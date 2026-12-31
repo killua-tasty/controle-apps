@@ -1,10 +1,10 @@
 {
-  "com.seucanal.app1": {
+  "com.killua.xadrez": {
     "expired": false,
-    "min_version": 1,
+    "min_version": 12,
     "title": "Atualização obrigatória",
-    "message": "Esta versão do aplicativo expirou. Clique abaixo para acessar o novo link.",
-    "redirect_url": "https://youtube.com",
+    "message": "Esta versão do Xadrez Killua expirou. Clique abaixo para acessar o novo link.",
+    "redirect_url": "https://youtu.be/GGaZQVaDqXw?si=WphuEmTthLgTSXfM",
     "auto_redirect": false
   }
 }
