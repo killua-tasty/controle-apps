@@ -1,0 +1,10 @@
+{
+  "com.seucanal.app1": {
+    "expired": false,
+    "min_version": 1,
+    "title": "Atualização obrigatória",
+    "message": "Esta versão do aplicativo expirou. Clique abaixo para acessar o novo link.",
+    "redirect_url": "https://youtube.com",
+    "auto_redirect": false
+  }
+}
