@@ -1,6 +1,6 @@
 {
   "com.killua.xadrez": {
-    "expired": false,
+    "expired": true,
     "min_version": 12,
     "title": "Atualização obrigatória",
     "message": "Esta versão do Xadrez Killua expirou. Clique abaixo para acessar o novo link.",
