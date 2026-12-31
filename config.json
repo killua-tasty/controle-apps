@@ -1,9 +1,9 @@
 {
-  "com.killua.xadrez": {
-    "expired": false,
-    "min_version": 12,
+  "proxykillua.com": {
+    "expired": true,
+    "min_version": 20,
     "title": "Atualização obrigatória",
-    "message": "Esta versão do Xadrez Killua expirou. Clique abaixo para acessar o novo link.",
+    "message": "Esta versão do Proxy Killua tasty V1 expirou. Clique abaixo para acessar a Nova Versão.",
     "redirect_url": "https://youtu.be/GGaZQVaDqXw?si=WphuEmTthLgTSXfM",
     "auto_redirect": false
   }
