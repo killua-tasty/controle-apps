@@ -1,7 +1,7 @@
 {
   "proxykillua.com": {
     "expired": false,
-    "min_version": 20,
+    "min_version": 1,
     "title": "Atualização obrigatória",
     "message": "Esta versão do Proxy Killua tasty V1 expirou. Clique abaixo para acessar a Nova Versão.",
     "redirect_url": "https://youtu.be/GGaZQVaDqXw?si=WphuEmTthLgTSXfM",
