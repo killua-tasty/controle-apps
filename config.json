@@ -8,7 +8,7 @@
     "auto_redirect": false
   },
   "com.killuatasty.esp": {
-    "expired": true,
+    "expired": false,
     "min_version": 1,
     "title": "Atualização obrigatória",
     "message": "Esta versão do KILLUA ESP V1 expirou. Clique abaixo para acessar a nova versão.",
