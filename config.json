@@ -6,12 +6,13 @@
     "message": "Esta versão do Proxy Killua tasty V1 expirou. Clique abaixo para acessar a Nova Versão.",
     "redirect_url": "https://youtu.be/GGaZQVaDqXw?si=WphuEmTthLgTSXfM",
     "auto_redirect": false
+  },
+  "com.killuatasty.esp": {
+    "expired": true,
+    "min_version": 1,
+    "title": "Atualização obrigatória",
+    "message": "Esta versão do KILLUA ESP V1 expirou. Clique abaixo para acessar a nova versão.",
+    "redirect_url": "https://youtu.be/GGaZQVaDqXw?si=WphuEmTthLgTSXfM",
+    "auto_redirect": false
   }
-"com.killuatasty.esp": {
-  "expired": true,
-  "min_version": 1,
-  "title": "Atualização obrigatória",
-  "message": "Esta versão do KILLUA ESP V1 expirou. Clique abaixo para acessar a nova versão.",
-  "redirect_url": "https://youtu.be/GGaZQVaDqXw?si=WphuEmTthLgTSXfM",
-  "auto_redirect": false
 }
